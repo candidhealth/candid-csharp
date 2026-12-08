@@ -46,6 +46,8 @@ public readonly record struct NotReadyReason : IStringEnum
 
     public static readonly NotReadyReason NoCoverage = new(Values.NoCoverage);
 
+    public static readonly NotReadyReason CopayUpdated = new(Values.CopayUpdated);
+
     public static readonly NotReadyReason Error = new(Values.Error);
 
     public static readonly NotReadyReason Manual = new(Values.Manual);
@@ -173,6 +175,8 @@ public readonly record struct NotReadyReason : IStringEnum
         public const string PriorAppointmentNotReady = "PRIOR_APPOINTMENT_NOT_READY";
 
         public const string NoCoverage = "NO_COVERAGE";
+
+        public const string CopayUpdated = "COPAY_UPDATED";
 
         public const string Error = "ERROR";
 

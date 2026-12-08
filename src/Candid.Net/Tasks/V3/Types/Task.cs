@@ -79,6 +79,12 @@ public record Task : IJsonOnDeserialized
     [JsonPropertyName("persisted_rule_id")]
     public string? PersistedRuleId { get; set; }
 
+    [JsonPropertyName("agent_job_id")]
+    public string? AgentJobId { get; set; }
+
+    [JsonPropertyName("insight_id")]
+    public string? InsightId { get; set; }
+
     [JsonPropertyName("organization_id")]
     public string? OrganizationId { get; set; }
 

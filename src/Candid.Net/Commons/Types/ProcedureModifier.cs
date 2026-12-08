@@ -389,6 +389,16 @@ public readonly record struct ProcedureModifier : IStringEnum
     /// </summary>
     public static readonly ProcedureModifier Ba = new(Values.Ba);
 
+    /// <summary>
+    /// Telehealth furnished through a virtual platform where the practitioner contracts with, or has a payment arrangement with, the platform entity
+    /// </summary>
+    public static readonly ProcedureModifier Bb = new(Values.Bb);
+
+    /// <summary>
+    /// Telehealth services furnished incident to a physician's or practitioner's professional service
+    /// </summary>
+    public static readonly ProcedureModifier Bc = new(Values.Bc);
+
     public static readonly ProcedureModifier Bg = new(Values.Bg);
 
     /// <summary>
@@ -2547,6 +2557,16 @@ public readonly record struct ProcedureModifier : IStringEnum
         /// Item furnished in conjunction with parenteral enteral nutrition (pen) services
         /// </summary>
         public const string Ba = "BA";
+
+        /// <summary>
+        /// Telehealth furnished through a virtual platform where the practitioner contracts with, or has a payment arrangement with, the platform entity
+        /// </summary>
+        public const string Bb = "BB";
+
+        /// <summary>
+        /// Telehealth services furnished incident to a physician's or practitioner's professional service
+        /// </summary>
+        public const string Bc = "BC";
 
         public const string Bg = "BG";
 

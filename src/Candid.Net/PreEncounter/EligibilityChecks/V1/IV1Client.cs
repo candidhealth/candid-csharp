@@ -84,4 +84,15 @@ public partial interface IV1Client
         RequestOptions? options = null,
         CancellationToken cancellationToken = default
     );
+
+    /// <summary>
+    /// Looks up a patient's Medicare Beneficiary Identifier (MBI) from demographics via a 270/271
+    /// sent to one of Stedi's dedicated MBI lookup payer IDs. Requires enrollment with Stedi for
+    /// the payer ID used (MBILU with SSN, MBILUNOSSN without) before real lookups will succeed.
+    /// </summary>
+    WithRawResponseTask<MbiLookupResponse> MbiLookupAsync(
+        MbiLookupRequest request,
+        RequestOptions? options = null,
+        CancellationToken cancellationToken = default
+    );
 }

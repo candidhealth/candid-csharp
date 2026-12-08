@@ -149,6 +149,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "phone_numbers": [
@@ -179,6 +181,8 @@ public class GetTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "member_id": "member_id",
@@ -199,6 +203,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "first_name": "first_name",
@@ -218,6 +224,8 @@ public class GetTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "member_id": "member_id",
@@ -238,6 +246,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "first_name": "first_name",
@@ -257,6 +267,8 @@ public class GetTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "member_id": "member_id",
@@ -277,6 +289,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "first_name": "first_name",
@@ -549,6 +563,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "phone_numbers": [
@@ -597,6 +613,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "secondary_identification": "secondary_identification",
@@ -612,6 +630,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "secondary_identification": {
@@ -631,6 +651,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "qualifier": "DQ",
@@ -651,6 +673,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "qualifier": "DQ",
@@ -671,6 +695,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "secondary_identification": {
@@ -692,6 +718,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "license_type": "MD"
@@ -703,6 +731,8 @@ public class GetTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "tax_id": "tax_id",
@@ -723,6 +753,8 @@ public class GetTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "related_causes_information": {

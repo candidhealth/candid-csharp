@@ -31,7 +31,19 @@ public record StreetAddressShortZip : IJsonOnDeserialized
     public required State State { get; set; }
 
     /// <summary>
-    /// 5-digit zip code
+    /// ISO 3166-1 alpha-2 country code, e.g. "CA". Any value other than "US" marks the address as international, in which case state must be FC and zip_code is a 3-15 character postal code.
+    /// </summary>
+    [JsonPropertyName("country")]
+    public string? Country { get; set; }
+
+    /// <summary>
+    /// The province, territory, or region of an international address, e.g. "ON". Only set when country is a non-US country; required when country is "CA".
+    /// </summary>
+    [JsonPropertyName("administrative_area")]
+    public string? AdministrativeArea { get; set; }
+
+    /// <summary>
+    /// 5-digit zip code, or a 3-15 character postal code for an international address
     /// </summary>
     [JsonPropertyName("zip_code")]
     public required string ZipCode { get; set; }

@@ -63,6 +63,8 @@ public class CreateTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "address_type": "DEFAULT"
@@ -74,6 +76,8 @@ public class CreateTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   },
                   "address_type": "DEFAULT"

@@ -3,6 +3,7 @@ using global::Candid.Net.Auth.Default;
 using global::Candid.Net.BillingNotes;
 using global::Candid.Net.ChargeCapture;
 using global::Candid.Net.ChargeCaptureBundles;
+using global::Candid.Net.ChargeEntry;
 using global::Candid.Net.Contracts;
 using global::Candid.Net.Core;
 using global::Candid.Net.Credentialing;
@@ -65,7 +66,7 @@ public partial class Candid : ICandid
                 { "X-Fern-Language", "C#" },
                 { "X-Fern-SDK-Name", "Candid.Net" },
                 { "X-Fern-SDK-Version", Version.Current },
-                { "User-Agent", "Candid.Net/1.41.1" },
+                { "User-Agent", "Candid.Net/1.42.0" },
             }
         );
         foreach (var header in platformHeaders)
@@ -90,6 +91,7 @@ public partial class Candid : ICandid
         BillingNotes = new BillingNotesClient(_client);
         ChargeCaptureBundles = new ChargeCaptureBundlesClient(_client);
         ChargeCapture = new ChargeCaptureClient(_client);
+        ChargeEntry = new ChargeEntryClient(_client);
         Contracts = new ContractsClient(_client);
         Credentialing = new CredentialingClient(_client);
         CustomSchemas = new CustomSchemasClient(_client);
@@ -140,6 +142,8 @@ public partial class Candid : ICandid
     public IChargeCaptureBundlesClient ChargeCaptureBundles { get; }
 
     public IChargeCaptureClient ChargeCapture { get; }
+
+    public IChargeEntryClient ChargeEntry { get; }
 
     public IContractsClient Contracts { get; }
 

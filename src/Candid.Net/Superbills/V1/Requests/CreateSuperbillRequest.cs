@@ -49,6 +49,12 @@ public record CreateSuperbillRequest
     [JsonPropertyName("include_unfinalized_claim_financials")]
     public bool? IncludeUnfinalizedClaimFinancials { get; set; }
 
+    /// <summary>
+    /// If true, each claim is followed by an itemized list of the payments and adjustments posted to it, in order by post date. Voided, reverted, and payer-reversed transactions are omitted. Only applies to claims whose financial amounts are shown (see include_unfinalized_claim_financials). Defaults to false.
+    /// </summary>
+    [JsonPropertyName("include_transaction_detail")]
+    public bool? IncludeTransactionDetail { get; set; }
+
     /// <inheritdoc />
     public override string ToString()
     {

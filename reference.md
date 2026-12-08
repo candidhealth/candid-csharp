@@ -764,6 +764,418 @@ await client.ChargeCapture.V1.FindByMetadataAsync(
 </dl>
 </details>
 
+## ChargeEntry V1
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">CreateAsync</a>(CreateChargeEntryRequest { ... }) -> WithRawResponseTask&lt;ChargeEntry&gt;</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.CreateAsync(
+    new CreateChargeEntryRequest
+    {
+        Data = new ChargeEntryData(),
+        ChargeExternalId = "charge_external_id",
+        PatientExternalId = "patient_external_id",
+        Status = ChargeEntryStatus.Planned,
+    }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `CreateChargeEntryRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">CreateFromPreEncounterPatientAsync</a>(CreateChargeEntryFromPreEncounterRequest { ... }) -> WithRawResponseTask&lt;ChargeEntry&gt;</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Create a Charge Entry from a pre-encounter patient and appointment. This endpoint is intended to be used by consumers who are managing
+patients and appointments in the pre-encounter service. Consumers who are not taking advantage
+of the pre-encounter service should use the standard create endpoint.
+
+At encounter creation time, information from the provided patient and appointment objects will be populated
+where applicable. In particular, the following fields are populated from the patient and appointment objects:
+  - Patient
+  - Referring Provider
+  - Subscriber Primary
+  - Subscriber Secondary
+  - Referral Number
+  - Responsible Party
+  - Guarantor
+
+Note that these fields should not be populated in the ChargeEntryData property of this endpoint, as they will be overwritten at encounter creation time.
+
+Utilizing this endpoint opts you into automatic updating of the encounter when the patient or appointment is updated, assuming the
+encounter has not already been submitted or adjudicated.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.CreateFromPreEncounterPatientAsync(
+    new CreateChargeEntryFromPreEncounterRequest
+    {
+        Data = new ChargeEntryData(),
+        ChargeExternalId = "charge_external_id",
+        PreEncounterPatientId = "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+        PreEncounterAppointmentIds = new List<string>()
+        {
+            "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+            "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+        },
+        Status = ChargeEntryStatus.Planned,
+    }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `CreateChargeEntryFromPreEncounterRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">UpdateAsync</a>(chargeEntryId, ChargeEntryUpdate { ... }) -> WithRawResponseTask&lt;ChargeEntry&gt;</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Update a Charge Entry. The status of a Charge Entry cannot be changed through this endpoint; use set_status instead.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.UpdateAsync(
+    "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+    new ChargeEntryUpdate()
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**chargeEntryId:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request:** `ChargeEntryUpdate` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">SetStatusAsync</a>(chargeEntryId, SetChargeEntryStatusRequest { ... }) -> WithRawResponseTask&lt;ChargeEntry&gt;</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Set the status of a Charge Entry. Only Charge Entries in the billable status are eligible to become claims.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.SetStatusAsync(
+    "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+    new SetChargeEntryStatusRequest { Status = ChargeEntryStatus.Planned }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**chargeEntryId:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request:** `SetChargeEntryStatusRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">GetAsync</a>(chargeEntryId) -> WithRawResponseTask&lt;ChargeEntry&gt;</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.GetAsync("d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32");
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**chargeEntryId:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">GetAllAsync</a>(GetAllChargeEntriesRequest { ... }) -> WithRawResponseTask&lt;ChargeEntryPage&gt;</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.GetAllAsync(new GetAllChargeEntriesRequest());
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `GetAllChargeEntriesRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.ChargeEntry.V1.<a href="/src/Candid.Net/ChargeEntry/V1/V1Client.cs">FindByMetadataAsync</a>(FindChargeEntriesByMetadataRequest { ... }) -> WithRawResponseTask&lt;ChargeEntryPage&gt;</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.ChargeEntry.V1.FindByMetadataAsync(
+    new FindChargeEntriesByMetadataRequest
+    {
+        Metadata = new List<SchemaInstance>()
+        {
+            new SchemaInstance
+            {
+                SchemaId = "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+                Content = new Dictionary<string, object?>()
+                {
+                    {
+                        "content",
+                        new Dictionary<object, object?>() { { "key", "value" } }
+                    },
+                },
+            },
+            new SchemaInstance
+            {
+                SchemaId = "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+                Content = new Dictionary<string, object?>()
+                {
+                    {
+                        "content",
+                        new Dictionary<object, object?>() { { "key", "value" } }
+                    },
+                },
+            },
+        },
+    }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `FindChargeEntriesByMetadataRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 ## Contracts V2
 <details><summary><code>client.Contracts.V2.<a href="/src/Candid.Net/Contracts/V2/V2Client.cs">GetAsync</a>(contractId, GetContractRequest { ... }) -> WithRawResponseTask&lt;ContractWithProviders&gt;</code></summary>
 <dl>
@@ -14128,6 +14540,73 @@ await client.PreEncounter.EligibilityChecks.V1.CoordinationOfBenefitsAsync(
 <dd>
 
 **request:** `CoordinationOfBenefitsRequest` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.PreEncounter.EligibilityChecks.V1.<a href="/src/Candid.Net/PreEncounter/EligibilityChecks/V1/V1Client.cs">MbiLookupAsync</a>(MbiLookupRequest { ... }) -> WithRawResponseTask&lt;MbiLookupResponse&gt;</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Looks up a patient's Medicare Beneficiary Identifier (MBI) from demographics via a 270/271
+sent to one of Stedi's dedicated MBI lookup payer IDs. Requires enrollment with Stedi for
+the payer ID used (MBILU with SSN, MBILUNOSSN without) before real lookups will succeed.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.PreEncounter.EligibilityChecks.V1.MbiLookupAsync(
+    new MbiLookupRequest
+    {
+        Provider = new MbiLookupProvider { Npi = "npi" },
+        Subscriber = new MbiLookupSubscriber
+        {
+            FirstName = "first_name",
+            LastName = "last_name",
+            DateOfBirth = "date_of_birth",
+        },
+    }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `MbiLookupRequest` 
     
 </dd>
 </dl>

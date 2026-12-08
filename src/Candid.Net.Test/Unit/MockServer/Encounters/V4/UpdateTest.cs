@@ -219,6 +219,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -242,6 +244,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -473,6 +477,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -496,6 +502,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -749,6 +757,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -772,6 +782,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -1003,6 +1015,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -1026,6 +1040,8 @@ public class UpdateTest : BaseMockServerTest
                           "address2": "address2",
                           "city": "city",
                           "state": "AA",
+                          "country": "country",
+                          "administrative_area": "administrative_area",
                           "zip_code": "zip_code"
                         },
                         "tax_id": "tax_id",
@@ -1114,6 +1130,8 @@ public class UpdateTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "clinical_trials": [
@@ -1148,6 +1166,8 @@ public class UpdateTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "clinical_trials": [
@@ -1185,6 +1205,8 @@ public class UpdateTest : BaseMockServerTest
                         "address2": "address2",
                         "city": "city",
                         "state": "AA",
+                        "country": "country",
+                        "administrative_area": "administrative_area",
                         "zip_code": "zip_code"
                       },
                       "clinical_trials": [
@@ -1246,6 +1268,8 @@ public class UpdateTest : BaseMockServerTest
                         "address2": "address2",
                         "city": "city",
                         "state": "AA",
+                        "country": "country",
+                        "administrative_area": "administrative_area",
                         "zip_code": "zip_code"
                       },
                       "clinical_trials": [
@@ -1302,6 +1326,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "first_name": "first_name",
@@ -1334,6 +1360,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 }
               },
@@ -1345,6 +1373,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1368,6 +1398,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1391,6 +1423,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1419,6 +1453,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1442,6 +1478,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1469,6 +1507,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1501,6 +1541,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1524,6 +1566,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1547,6 +1591,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "tax_id": "tax_id",
@@ -1572,6 +1618,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "secondary_identification": "secondary_identification",
@@ -1600,6 +1648,8 @@ public class UpdateTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   }
                 },
@@ -1611,6 +1661,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "first_name": "first_name",
@@ -1640,6 +1692,8 @@ public class UpdateTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   }
                 },
@@ -1651,6 +1705,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "first_name": "first_name",
@@ -1680,6 +1736,8 @@ public class UpdateTest : BaseMockServerTest
                     "address2": "address2",
                     "city": "city",
                     "state": "AA",
+                    "country": "country",
+                    "administrative_area": "administrative_area",
                     "zip_code": "zip_code"
                   }
                 },
@@ -1691,6 +1749,8 @@ public class UpdateTest : BaseMockServerTest
                   "address2": "address2",
                   "city": "city",
                   "state": "AA",
+                  "country": "country",
+                  "administrative_area": "administrative_area",
                   "zip_code": "zip_code"
                 },
                 "first_name": "first_name",
@@ -2039,6 +2099,8 @@ public class UpdateTest : BaseMockServerTest
                 "address2": "address2",
                 "city": "city",
                 "state": "AA",
+                "country": "country",
+                "administrative_area": "administrative_area",
                 "zip_code": "zip_code"
               },
               "synchronicity": "Synchronous",

@@ -2,6 +2,7 @@ using global::Candid.Net.Auth;
 using global::Candid.Net.BillingNotes;
 using global::Candid.Net.ChargeCapture;
 using global::Candid.Net.ChargeCaptureBundles;
+using global::Candid.Net.ChargeEntry;
 using global::Candid.Net.Contracts;
 using global::Candid.Net.Credentialing;
 using global::Candid.Net.CustomSchemas;
@@ -52,6 +53,7 @@ public partial interface ICandid
     public IBillingNotesClient BillingNotes { get; }
     public IChargeCaptureBundlesClient ChargeCaptureBundles { get; }
     public IChargeCaptureClient ChargeCapture { get; }
+    public IChargeEntryClient ChargeEntry { get; }
     public IContractsClient Contracts { get; }
     public ICredentialingClient Credentialing { get; }
     public ICustomSchemasClient CustomSchemas { get; }

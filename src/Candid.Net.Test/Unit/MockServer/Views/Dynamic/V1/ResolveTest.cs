@@ -100,6 +100,8 @@ public class ResolveTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "secondary_identification": "secondary_identification",
@@ -252,6 +254,8 @@ public class ResolveTest : BaseMockServerTest
                       "address2": "address2",
                       "city": "city",
                       "state": "AA",
+                      "country": "country",
+                      "administrative_area": "administrative_area",
                       "zip_code": "zip_code"
                     },
                     "secondary_identification": "secondary_identification",

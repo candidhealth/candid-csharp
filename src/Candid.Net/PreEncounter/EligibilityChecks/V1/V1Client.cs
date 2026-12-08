@@ -689,6 +689,87 @@ public partial class V1Client : IV1Client
         }
     }
 
+    private async global::System.Threading.Tasks.Task<
+        WithRawResponse<MbiLookupResponse>
+    > MbiLookupAsyncCore(
+        MbiLookupRequest request,
+        RequestOptions? options = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        var _headers = await new global::Candid.Net.Core.HeadersBuilder.Builder()
+            .Add(_client.Options.Headers)
+            .Add(_client.Options.AdditionalHeaders)
+            .Add(options?.AdditionalHeaders)
+            .BuildAsync()
+            .ConfigureAwait(false);
+        var response = await _client
+            .SendRequestAsync(
+                new JsonRequest
+                {
+                    BaseUrl = _client.Options.Environment.PreEncounter,
+                    Method = HttpMethod.Post,
+                    Path = "/eligibility-checks/v1/mbi-lookup",
+                    Body = request,
+                    Headers = _headers,
+                    Options = options,
+                },
+                cancellationToken
+            )
+            .ConfigureAwait(false);
+        if (response.StatusCode is >= 200 and < 400)
+        {
+            var responseBody = await response
+                .Raw.Content.ReadAsStringAsync(cancellationToken)
+                .ConfigureAwait(false);
+            try
+            {
+                var responseData = JsonUtils.Deserialize<MbiLookupResponse>(responseBody)!;
+                return new WithRawResponse<MbiLookupResponse>()
+                {
+                    Data = responseData,
+                    RawResponse = new global::Candid.Net.RawResponse()
+                    {
+                        StatusCode = response.Raw.StatusCode,
+                        Url = response.Raw.RequestMessage?.RequestUri ?? new Uri("about:blank"),
+                        Headers = ResponseHeaders.FromHttpResponseMessage(response.Raw),
+                    },
+                };
+            }
+            catch (JsonException e)
+            {
+                throw new CandidApiException(
+                    "Failed to deserialize response",
+                    response.StatusCode,
+                    responseBody,
+                    e,
+                    rawResponse: new global::Candid.Net.RawResponse()
+                    {
+                        StatusCode = response.Raw.StatusCode,
+                        Url = response.Raw.RequestMessage?.RequestUri ?? new Uri("about:blank"),
+                        Headers = ResponseHeaders.FromHttpResponseMessage(response.Raw),
+                    }
+                );
+            }
+        }
+        {
+            var responseBody = await response
+                .Raw.Content.ReadAsStringAsync(cancellationToken)
+                .ConfigureAwait(false);
+            throw new CandidApiException(
+                $"Error with status code {response.StatusCode}",
+                response.StatusCode,
+                responseBody,
+                rawResponse: new global::Candid.Net.RawResponse()
+                {
+                    StatusCode = response.Raw.StatusCode,
+                    Url = response.Raw.RequestMessage?.RequestUri ?? new Uri("about:blank"),
+                    Headers = ResponseHeaders.FromHttpResponseMessage(response.Raw),
+                }
+            );
+        }
+    }
+
     /// <summary>
     /// Sends real-time eligibility checks to payers through Stedi.
     /// </summary>
@@ -891,6 +972,36 @@ public partial class V1Client : IV1Client
     {
         return new WithRawResponseTask<CoordinationOfBenefitsResponse>(
             CoordinationOfBenefitsAsyncCore(request, options, cancellationToken)
+        );
+    }
+
+    /// <summary>
+    /// Looks up a patient's Medicare Beneficiary Identifier (MBI) from demographics via a 270/271
+    /// sent to one of Stedi's dedicated MBI lookup payer IDs. Requires enrollment with Stedi for
+    /// the payer ID used (MBILU with SSN, MBILUNOSSN without) before real lookups will succeed.
+    /// </summary>
+    /// <example><code>
+    /// await client.PreEncounter.EligibilityChecks.V1.MbiLookupAsync(
+    ///     new MbiLookupRequest
+    ///     {
+    ///         Provider = new MbiLookupProvider { Npi = "npi" },
+    ///         Subscriber = new MbiLookupSubscriber
+    ///         {
+    ///             FirstName = "first_name",
+    ///             LastName = "last_name",
+    ///             DateOfBirth = "date_of_birth",
+    ///         },
+    ///     }
+    /// );
+    /// </code></example>
+    public WithRawResponseTask<MbiLookupResponse> MbiLookupAsync(
+        MbiLookupRequest request,
+        RequestOptions? options = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        return new WithRawResponseTask<MbiLookupResponse>(
+            MbiLookupAsyncCore(request, options, cancellationToken)
         );
     }
 }
