@@ -316,6 +316,15 @@ public record PreServiceEncounterCreate : IJsonOnDeserialized
     public PropertyCasualtyPatientIdentifierCreate? PropertyCasualtyPatientIdentifier { get; set; }
 
     /// <summary>
+    /// 837p Loop2300 DTP*435, CMS-1500 Box 18 or UB-04 Form Locator 12.
+    /// Required on all ambulance claims when the patient was known to be admitted to the hospital.
+    /// OR
+    /// Required on all claims involving inpatient medical visits.
+    /// </summary>
+    [JsonPropertyName("admission_date")]
+    public DateOnly? AdmissionDate { get; set; }
+
+    /// <summary>
     /// 837i Loop 2300 DTP-03
     /// Extension of the admission date with hour (0-23 integer) details.
     /// </summary>

@@ -143,6 +143,13 @@ public record EncounterFilter : IJsonOnDeserialized
     [JsonPropertyName("patient_external_id")]
     public StringFilter? PatientExternalId { get; set; }
 
+    /// <summary>
+    /// Filter on the patient's last name, case-insensitively. The range modes compare name prefixes, so both bounds
+    /// are inclusive: min "A" and max "F" match every last name starting with A through F, including "Fox".
+    /// </summary>
+    [JsonPropertyName("patient_last_name")]
+    public RangeableStringFilter? PatientLastName { get; set; }
+
     [JsonPropertyName("patient_state")]
     public SetFilter? PatientState { get; set; }
 

@@ -29,6 +29,15 @@ public record PatientRefundCreate
     public RefundReason? RefundReason { get; set; }
 
     /// <summary>
+    /// The client's own identifier for this refund. When provided by an API client, a retry with the
+    /// same source_internal_id returns the original refund instead of creating a duplicate; a retry
+    /// with a different amount or patient is rejected with a 409. Voiding a refund frees its
+    /// source_internal_id for reuse.
+    /// </summary>
+    [JsonPropertyName("source_internal_id")]
+    public string? SourceInternalId { get; set; }
+
+    /// <summary>
     /// Optional restrictions constraining which claims this refund's credit can be
     /// auto-allocated to (e.g. billing provider NPI). Restriction (type, value) pairs must be
     /// unique. When omitted, the refund is unrestricted. Refunds created from an existing

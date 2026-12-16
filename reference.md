@@ -3326,6 +3326,21 @@ await client.Credentialing.V2.DeleteAsync("d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
 <dl>
 <dd>
 
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Partially updates a credentialing span. Only fields included in the request are changed; omitted fields keep their current values.
+**Warning:** explicitly sending `null` for `start_date` clears that field in the database. Omit `start_date` entirely to leave it unchanged, and send a complete (PUT-style) representation in a single PATCH request rather than partial or empty field values.
+</dd>
+</dl>
+</dd>
+</dl>
+
 #### 🔌 Usage
 
 <dl>
@@ -3810,6 +3825,21 @@ await client.Credentialing.V3.DeleteAsync("d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
 <details><summary><code>client.Credentialing.V3.<a href="/src/Candid.Net/Credentialing/V3/V3Client.cs">UpdateAsync</a>(providerCredentialingId, ProviderCredentialingSpanUpdate { ... }) -> WithRawResponseTask&lt;ProviderCredentialingSpan&gt;</code></summary>
 <dl>
 <dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Partially updates a credentialing span. Only fields included in the request are changed; omitted fields keep their current values.
+**Warning:** explicitly sending `null` for `start_date` clears that field in the database. Omit `start_date` entirely to leave it unchanged, and send a complete (PUT-style) representation in a single PATCH request rather than partial or empty field values.
+</dd>
+</dl>
+</dd>
+</dl>
 
 #### 🔌 Usage
 

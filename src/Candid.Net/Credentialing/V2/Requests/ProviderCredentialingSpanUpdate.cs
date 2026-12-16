@@ -20,7 +20,7 @@ public record ProviderCredentialingSpanUpdate
     public string? PayerUuid { get; set; }
 
     /// <summary>
-    /// Start date of the credentialing span.
+    /// Start date of the credentialing span. Sending `null` explicitly clears the existing start date; omit this field to leave it unchanged.
     /// </summary>
     [JsonPropertyName("start_date")]
     public DateOnly? StartDate { get; set; }

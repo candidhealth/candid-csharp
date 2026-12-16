@@ -35,7 +35,7 @@ public record InsuranceCardCreate : IJsonOnDeserialized
     public string? ImageUrlBack { get; set; }
 
     /// <summary>
-    /// Set to PAYER_PLAN_GROUP to use Payer Plans for automatic payer resolution. See Payer Information documentation for details.
+    /// Set to PAYER_PLAN_GROUP to use Payer Plans for automatic payer resolution. When set to PAYER_PLAN_GROUP, payer_id and payer_name are ignored and resolved from payer_plan_group_name, so any value may be passed for them. If payer_plan_group_id is also provided, it must belong to the resolved payer. See Payer Information documentation for details.
     /// </summary>
     [JsonPropertyName("emr_payer_crosswalk")]
     public EmrPayerCrosswalk? EmrPayerCrosswalk { get; set; }

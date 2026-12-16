@@ -234,6 +234,10 @@ public readonly record struct LicenseType : IStringEnum
 
     public static readonly LicenseType Rt = new(Values.Rt);
 
+    public static readonly LicenseType Bt = new(Values.Bt);
+
+    public static readonly LicenseType Abat = new(Values.Abat);
+
     public LicenseType(string value)
     {
         Value = value;
@@ -555,5 +559,9 @@ public readonly record struct LicenseType : IStringEnum
         public const string Imft = "IMFT";
 
         public const string Rt = "RT";
+
+        public const string Bt = "BT";
+
+        public const string Abat = "ABAT";
     }
 }

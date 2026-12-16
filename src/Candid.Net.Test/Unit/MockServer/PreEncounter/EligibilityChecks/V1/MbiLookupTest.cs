@@ -50,10 +50,7 @@ public class MbiLookupTest : BaseMockServerTest
                   "code?": "code?",
                   "followupAction?": "followupAction?"
                 }
-              ],
-              "raw_response": {
-                "key": "value"
-              }
+              ]
             }
             """;
 

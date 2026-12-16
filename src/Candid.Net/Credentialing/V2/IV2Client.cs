@@ -66,6 +66,10 @@ public partial interface IV2Client
         CancellationToken cancellationToken = default
     );
 
+    /// <summary>
+    /// Partially updates a credentialing span. Only fields included in the request are changed; omitted fields keep their current values.
+    /// **Warning:** explicitly sending `null` for `start_date` clears that field in the database. Omit `start_date` entirely to leave it unchanged, and send a complete (PUT-style) representation in a single PATCH request rather than partial or empty field values.
+    /// </summary>
     WithRawResponseTask<ProviderCredentialingSpan> UpdateAsync(
         string providerCredentialingId,
         ProviderCredentialingSpanUpdate request,

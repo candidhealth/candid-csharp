@@ -24,6 +24,15 @@ public record EncounterWorkQueueSnooze : IJsonOnDeserialized
     [JsonPropertyName("snooze_reason")]
     public required SnoozeReason SnoozeReason { get; set; }
 
+    /// <summary>
+    /// The built-in or custom snooze reason. `snooze_reason` is `Other` for custom reasons.
+    /// </summary>
+    [JsonPropertyName("snooze_reason_id")]
+    public required string SnoozeReasonId { get; set; }
+
+    [JsonPropertyName("snooze_reason_label")]
+    public required string SnoozeReasonLabel { get; set; }
+
     [JsonPropertyName("comments")]
     public string? Comments { get; set; }
 

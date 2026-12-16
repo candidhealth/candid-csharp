@@ -61,12 +61,6 @@ public record MbiLookupResponse : IJsonOnDeserialized
     [JsonPropertyName("errors")]
     public IEnumerable<EligibilityCheckErrorDetails>? Errors { get; set; }
 
-    /// <summary>
-    /// Raw passthrough of Stedi's full 271 response.
-    /// </summary>
-    [JsonPropertyName("raw_response")]
-    public object? RawResponse { get; set; }
-
     [JsonIgnore]
     public ReadOnlyAdditionalProperties AdditionalProperties { get; private set; } = new();
 

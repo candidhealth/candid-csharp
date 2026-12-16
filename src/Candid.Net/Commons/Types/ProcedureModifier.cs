@@ -385,6 +385,16 @@ public readonly record struct ProcedureModifier : IStringEnum
     public static readonly ProcedureModifier Az = new(Values.Az);
 
     /// <summary>
+    /// Visit complexity inherent to new or established office/outpatient or home or residence evaluation and management service, associated with medical care services that serve as the continuing focal point for all needed health care services and/or with medical care services that are part of ongoing care related to a patient's single, serious condition or a complex condition
+    /// </summary>
+    public static readonly ProcedureModifier B1 = new(Values.B1);
+
+    /// <summary>
+    /// Visit complexity inherent to new or established office/outpatient or home or residence evaluation and management service, associated with medical care services furnished by a participant or practitioner participating in a Medicare accountable care organization. Services must serve as the continuing focal point for all needed health care services and/or be part of ongoing care related to a patient's single, serious condition or complex condition
+    /// </summary>
+    public static readonly ProcedureModifier B2 = new(Values.B2);
+
+    /// <summary>
     /// Item furnished in conjunction with parenteral enteral nutrition (pen) services
     /// </summary>
     public static readonly ProcedureModifier Ba = new(Values.Ba);
@@ -2552,6 +2562,16 @@ public readonly record struct ProcedureModifier : IStringEnum
         /// Physician providing a service in a dental health professional shortage area for the purpose of an EHR incentive payment
         /// </summary>
         public const string Az = "AZ";
+
+        /// <summary>
+        /// Visit complexity inherent to new or established office/outpatient or home or residence evaluation and management service, associated with medical care services that serve as the continuing focal point for all needed health care services and/or with medical care services that are part of ongoing care related to a patient's single, serious condition or a complex condition
+        /// </summary>
+        public const string B1 = "B1";
+
+        /// <summary>
+        /// Visit complexity inherent to new or established office/outpatient or home or residence evaluation and management service, associated with medical care services furnished by a participant or practitioner participating in a Medicare accountable care organization. Services must serve as the continuing focal point for all needed health care services and/or be part of ongoing care related to a patient's single, serious condition or complex condition
+        /// </summary>
+        public const string B2 = "B2";
 
         /// <summary>
         /// Item furnished in conjunction with parenteral enteral nutrition (pen) services

@@ -131,6 +131,8 @@ public class ResolveTest : BaseMockServerTest
                     "created_by": "created_by",
                     "updated_by": "updated_by",
                     "snooze_reason": "Pending Appeal",
+                    "snooze_reason_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+                    "snooze_reason_label": "snooze_reason_label",
                     "comments": "comments",
                     "start_date": "2023-01-15",
                     "end_date": "2023-01-15"
@@ -285,6 +287,8 @@ public class ResolveTest : BaseMockServerTest
                     "created_by": "created_by",
                     "updated_by": "updated_by",
                     "snooze_reason": "Pending Appeal",
+                    "snooze_reason_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+                    "snooze_reason_label": "snooze_reason_label",
                     "comments": "comments",
                     "start_date": "2023-01-15",
                     "end_date": "2023-01-15"

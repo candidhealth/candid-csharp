@@ -26,6 +26,8 @@ public readonly record struct EncounterSortableFields : IStringEnum
 
     public static readonly EncounterSortableFields PatientName = new(Values.PatientName);
 
+    public static readonly EncounterSortableFields PatientLastName = new(Values.PatientLastName);
+
     public static readonly EncounterSortableFields BillingProviderTaxId = new(
         Values.BillingProviderTaxId
     );
@@ -237,6 +239,8 @@ public readonly record struct EncounterSortableFields : IStringEnum
         public const string ClaimStatus = "status";
 
         public const string PatientName = "patient_name";
+
+        public const string PatientLastName = "patient_last_name";
 
         public const string BillingProviderTaxId = "billing_provider_tax_id";
 
