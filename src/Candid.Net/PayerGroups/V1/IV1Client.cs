@@ -1,5 +1,6 @@
 using global::Candid.Net;
 using global::Candid.Net.Core;
+using global::Candid.Net.PayerPlanGroups.V1;
 
 namespace Candid.Net.PayerGroups.V1;
 
@@ -40,6 +41,17 @@ public partial interface IV1Client
     WithRawResponseTask<PayerGroup> UpdateAsync(
         string payerGroupId,
         MutablePayerGroup request,
+        RequestOptions? options = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Creates a payer plan directly in the given payer group. The payer plan is immediately covered by any
+    /// contracts, credentialing, and fee schedules attached to the payer group.
+    /// </summary>
+    WithRawResponseTask<PayerPlanGroup> CreatePayerPlanAsync(
+        string payerGroupId,
+        MutablePayerPlanGroup request,
         RequestOptions? options = null,
         CancellationToken cancellationToken = default
     );

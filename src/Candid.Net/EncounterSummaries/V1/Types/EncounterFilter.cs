@@ -177,6 +177,9 @@ public record EncounterFilter : IJsonOnDeserialized
     [JsonPropertyName("days_in_queue")]
     public IntRangeFilter? DaysInQueue { get; set; }
 
+    [JsonPropertyName("days_since_unsnoozed")]
+    public IntRangeFilter? DaysSinceUnsnoozed { get; set; }
+
     [JsonPropertyName("tag_ids")]
     public SetFilter? TagIds { get; set; }
 

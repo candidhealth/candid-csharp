@@ -663,7 +663,8 @@ public class GetCoverageSnapshotTest : BaseMockServerTest
                     "dx_codes": [
                       "dx_codes",
                       "dx_codes"
-                    ]
+                    ],
+                    "utilization_group_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
                   },
                   {
                     "payer_id": "payer_id",
@@ -692,7 +693,8 @@ public class GetCoverageSnapshotTest : BaseMockServerTest
                     "dx_codes": [
                       "dx_codes",
                       "dx_codes"
-                    ]
+                    ],
+                    "utilization_group_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
                   }
                 ],
                 "referrals": [
@@ -795,7 +797,8 @@ public class GetCoverageSnapshotTest : BaseMockServerTest
                     ],
                     "applyForAllCptCodes": true,
                     "payer_id": "payer_id",
-                    "payer_name": "payer_name"
+                    "payer_name": "payer_name",
+                    "utilization_group_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
                   },
                   {
                     "provider": {
@@ -896,7 +899,8 @@ public class GetCoverageSnapshotTest : BaseMockServerTest
                     ],
                     "applyForAllCptCodes": true,
                     "payer_id": "payer_id",
-                    "payer_name": "payer_name"
+                    "payer_name": "payer_name",
+                    "utilization_group_id": "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32"
                   }
                 ],
                 "primary_service_facility_id": "primary_service_facility_id",

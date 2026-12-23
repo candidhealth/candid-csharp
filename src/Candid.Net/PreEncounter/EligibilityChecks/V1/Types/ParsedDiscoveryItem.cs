@@ -25,6 +25,18 @@ public record ParsedDiscoveryItem : IJsonOnDeserialized
     [JsonPropertyName("benefits")]
     public CoverageBenefits? Benefits { get; set; }
 
+    [JsonPropertyName("other_coverages")]
+    public IEnumerable<OtherCoverage>? OtherCoverages { get; set; }
+
+    [JsonPropertyName("medicaid_fields")]
+    public MedicaidFields? MedicaidFields { get; set; }
+
+    [JsonPropertyName("medicare_id")]
+    public MedicareId? MedicareId { get; set; }
+
+    [JsonPropertyName("plan_type")]
+    public PlanType? PlanType { get; set; }
+
     [JsonIgnore]
     public ReadOnlyAdditionalProperties AdditionalProperties { get; private set; } = new();
 

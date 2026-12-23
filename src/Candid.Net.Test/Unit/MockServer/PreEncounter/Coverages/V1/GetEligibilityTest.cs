@@ -159,7 +159,68 @@ public class GetEligibilityTest : BaseMockServerTest
                     ],
                     "notes": "notes",
                     "autoUpdatedEligibilityCheckId": "autoUpdatedEligibilityCheckId"
-                  }
+                  },
+                  "other_coverages": [
+                    {
+                      "kind": "MEDICARE_PART_A",
+                      "payer_order": "PRIMARY",
+                      "insurance_type_code": "insurance_type_code",
+                      "entity_name": "entity_name",
+                      "entity_role": "entity_role",
+                      "entity_identification": "entity_identification",
+                      "entity_identification_value": "entity_identification_value",
+                      "service_type_codes": [
+                        "service_type_codes",
+                        "service_type_codes"
+                      ],
+                      "policy_number": "policy_number",
+                      "member_id": "member_id",
+                      "start_date": "2023-01-15",
+                      "end_date": "2023-01-15",
+                      "notes": [
+                        "notes",
+                        "notes"
+                      ]
+                    },
+                    {
+                      "kind": "MEDICARE_PART_A",
+                      "payer_order": "PRIMARY",
+                      "insurance_type_code": "insurance_type_code",
+                      "entity_name": "entity_name",
+                      "entity_role": "entity_role",
+                      "entity_identification": "entity_identification",
+                      "entity_identification_value": "entity_identification_value",
+                      "service_type_codes": [
+                        "service_type_codes",
+                        "service_type_codes"
+                      ],
+                      "policy_number": "policy_number",
+                      "member_id": "member_id",
+                      "start_date": "2023-01-15",
+                      "end_date": "2023-01-15",
+                      "notes": [
+                        "notes",
+                        "notes"
+                      ]
+                    }
+                  ],
+                  "medicaid_fields": {
+                    "eligibility_category": {
+                      "category": "SSI",
+                      "raw_text": "raw_text",
+                      "source": "PLAN_INFORMATION"
+                    },
+                    "is_expansion_adult": true,
+                    "is_dual_eligible": true,
+                    "is_qmb": true,
+                    "renewal_date": "2023-01-15",
+                    "renewal_date_source": "NOTE"
+                  },
+                  "medicare_id": {
+                    "value": "value",
+                    "source": "PLAN_INFORMATION_HIC_NUMBER"
+                  },
+                  "plan_type": "STATE_MEDICAID"
                 },
                 "request_corrections": [
                   {

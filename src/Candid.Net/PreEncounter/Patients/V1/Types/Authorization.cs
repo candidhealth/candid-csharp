@@ -70,6 +70,12 @@ public record Authorization : IJsonOnDeserialized
     [JsonPropertyName("dx_codes")]
     public IEnumerable<string>? DxCodes { get; set; }
 
+    /// <summary>
+    /// When set, authorizations with the same `utilization_group_id` share one utilization limit across their CPT codes. Grouped authorizations must have the same authorization number, payer, units, quantity, period, billing provider NPI, service facility, and dx codes. Send this field back on updates to keep an authorization in its group, or send `null` to remove it.
+    /// </summary>
+    [JsonPropertyName("utilization_group_id")]
+    public string? UtilizationGroupId { get; set; }
+
     [JsonIgnore]
     public ReadOnlyAdditionalProperties AdditionalProperties { get; private set; } = new();
 

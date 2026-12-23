@@ -54,6 +54,16 @@ public partial interface IV1Client
     );
 
     /// <summary>
+    /// Removes the deactivated flag for an organization external provider. The path must contain the most recent version plus 1 to prevent race conditions. Reactivating historic versions is not supported. BadRequestError is returned when the NPI is already in use by another active provider.
+    /// </summary>
+    WithRawResponseTask ReactivateAsync(
+        string id,
+        string version,
+        RequestOptions? options = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
     /// Scans up to 1000 organization external provider updates. The since query parameter is inclusive, and the result list is ordered by updatedAt ascending.
     ///
     /// **Polling Pattern:**

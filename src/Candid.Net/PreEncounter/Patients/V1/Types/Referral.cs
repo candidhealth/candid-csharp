@@ -49,6 +49,12 @@ public record Referral : IJsonOnDeserialized
     [JsonPropertyName("payer_name")]
     public string? PayerName { get; set; }
 
+    /// <summary>
+    /// When set, referrals with the same `utilization_group_id` are grouped. Grouped referrals must have the same referral number, provider, payer, units, quantity, period, service facility, and `apply_for_all_cpt_codes`. Send this field back on updates to keep a referral in its group, or send `null` to remove it.
+    /// </summary>
+    [JsonPropertyName("utilization_group_id")]
+    public string? UtilizationGroupId { get; set; }
+
     [JsonIgnore]
     public ReadOnlyAdditionalProperties AdditionalProperties { get; private set; } = new();
 

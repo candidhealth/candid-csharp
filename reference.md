@@ -10865,6 +10865,77 @@ await client.PayerGroups.V1.UpdateAsync(
 </dl>
 </details>
 
+<details><summary><code>client.PayerGroups.V1.<a href="/src/Candid.Net/PayerGroups/V1/V1Client.cs">CreatePayerPlanAsync</a>(payerGroupId, MutablePayerPlanGroup { ... }) -> WithRawResponseTask&lt;PayerPlanGroup&gt;</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Creates a payer plan directly in the given payer group. The payer plan is immediately covered by any
+contracts, credentialing, and fee schedules attached to the payer group.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.PayerGroups.V1.CreatePayerPlanAsync(
+    "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+    new MutablePayerPlanGroup
+    {
+        PlanGroupName = "plan_group_name",
+        PayerUuid = "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+        PlanType = SourceOfPaymentCode.SelfPay,
+    }
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**payerGroupId:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request:** `MutablePayerPlanGroup` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 ## PayerPlanGroups V1
 <details><summary><code>client.PayerPlanGroups.V1.<a href="/src/Candid.Net/PayerPlanGroups/V1/V1Client.cs">GetMultiAsync</a>(PayerPlanGroupGetMultiRequest { ... }) -> WithRawResponseTask&lt;PayerPlanGroupPage&gt;</code></summary>
 <dl>
@@ -15997,6 +16068,71 @@ Sets an organization external provider as deactivated. The path must contain the
 
 ```csharp
 await client.PreEncounter.OrganizationExternalProviders.V1.DeactivateAsync(
+    "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
+    "version"
+);
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**id:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**version:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.PreEncounter.OrganizationExternalProviders.V1.<a href="/src/Candid.Net/PreEncounter/OrganizationExternalProviders/V1/V1Client.cs">ReactivateAsync</a>(id, version) -> WithRawResponseTask</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Removes the deactivated flag for an organization external provider. The path must contain the most recent version plus 1 to prevent race conditions. Reactivating historic versions is not supported. BadRequestError is returned when the NPI is already in use by another active provider.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```csharp
+await client.PreEncounter.OrganizationExternalProviders.V1.ReactivateAsync(
     "d5e9c84f-c2b2-4bf4-b4b0-7ffd7a9ffc32",
     "version"
 );
